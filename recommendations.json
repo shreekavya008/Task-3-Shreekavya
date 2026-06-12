@@ -1,0 +1,146 @@
+{
+  "timestamp": "2026-06-12T17:27:54.235734",
+  "user_skills": [
+    "sql",
+    "aws",
+    "python"
+  ],
+  "recommendations": [
+    {
+      "job_role": "DevOps Engineer",
+      "score": 0.32192930627667377,
+      "confidence": 25.54,
+      "matched_skills": [
+        "aws"
+      ],
+      "gap_analysis": {
+        "matched": [
+          "aws"
+        ],
+        "missing": [
+          "kubernetes",
+          "bash",
+          "automation",
+          "cloud",
+          "docker",
+          "linux",
+          "ci_cd",
+          "git",
+          "monitoring"
+        ],
+        "gap_percentage": 90.0
+      },
+      "learning_path": {
+        "immediate_skills": [
+          "kubernetes",
+          "bash",
+          "automation"
+        ],
+        "intermediate_roles": [
+          {
+            "role": "DevOps Engineer",
+            "shared_with_user": 1,
+            "shared_with_target": 10
+          },
+          {
+            "role": "Cloud Architect",
+            "shared_with_user": 1,
+            "shared_with_target": 5
+          }
+        ],
+        "total_gap": 9
+      }
+    },
+    {
+      "job_role": "Cloud Architect",
+      "score": 0.2825711630615076,
+      "confidence": 22.78,
+      "matched_skills": [
+        "aws"
+      ],
+      "gap_analysis": {
+        "matched": [
+          "aws"
+        ],
+        "missing": [
+          "azure",
+          "security",
+          "networking",
+          "kubernetes",
+          "gcp",
+          "automation",
+          "terraform",
+          "cloud",
+          "docker"
+        ],
+        "gap_percentage": 90.0
+      },
+      "learning_path": {
+        "immediate_skills": [
+          "azure",
+          "security",
+          "networking"
+        ],
+        "intermediate_roles": [
+          {
+            "role": "Cloud Architect",
+            "shared_with_user": 1,
+            "shared_with_target": 10
+          },
+          {
+            "role": "DevOps Engineer",
+            "shared_with_user": 1,
+            "shared_with_target": 5
+          }
+        ],
+        "total_gap": 9
+      }
+    },
+    {
+      "job_role": "Full Stack Developer",
+      "score": 0.0922464595519898,
+      "confidence": 12.46,
+      "matched_skills": [
+        "sql",
+        "python"
+      ],
+      "gap_analysis": {
+        "matched": [
+          "python",
+          "sql"
+        ],
+        "missing": [
+          "rest",
+          "react",
+          "docker",
+          "git",
+          "html",
+          "css",
+          "javascript",
+          "node"
+        ],
+        "gap_percentage": 80.0
+      },
+      "learning_path": {
+        "immediate_skills": [
+          "rest",
+          "react",
+          "docker"
+        ],
+        "intermediate_roles": [
+          {
+            "role": "Full Stack Developer",
+            "shared_with_user": 2,
+            "shared_with_target": 10
+          },
+          {
+            "role": "Backend Developer",
+            "shared_with_user": 2,
+            "shared_with_target": 5
+          }
+        ],
+        "total_gap": 8
+      }
+    }
+  ]
+}
